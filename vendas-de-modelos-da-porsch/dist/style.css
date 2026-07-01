@@ -1,0 +1,205 @@
+:root {
+    --porsche-black: #000000;
+    --porsche-dark-grey: #1c1c1e;
+    --porsche-light-grey: #f5f5f7;
+    --porsche-border: #e2e2e7;
+    --porsche-gold: #d4af37;
+    --porsche-white: #ffffff;
+    --text-main: #111111;
+    --text-muted: #6e6e73;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: var(--porsche-light-grey);
+    color: var(--text-main);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--porsche-black);
+    color: var(--porsche-white);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--porsche-gold);
+    letter-spacing: 1px;
+}
+
+header h1 {
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+header .brand-subtitle {
+    font-size: 11px;
+    color: var(--porsche-gold);
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    padding: 30px 40px;
+    flex-grow: 1;
+}
+
+.sidebar {
+    background-color: var(--porsche-white);
+    border: 1px solid var(--porsche-border);
+    padding: 25px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sidebar h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--porsche-border);
+    color: var(--porsche-black);
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.filter-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--porsche-border);
+    background-color: var(--porsche-light-grey);
+    font-size: 13px;
+    border-radius: 4px;
+    color: var(--text-main);
+    outline: none;
+}
+
+.clear-filters-btn {
+    margin-top: auto;
+    background-color: var(--porsche-black);
+    color: var(--porsche-white);
+    border: none;
+    padding: 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 500;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.kpi-card {
+    background-color: var(--porsche-white);
+    border: 1px solid var(--porsche-border);
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.kpi-title {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.kpi-value {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--porsche-black);
+}
+
+.insights-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+.chart-card, .table-card {
+    background-color: var(--porsche-white);
+    border: 1px solid var(--porsche-border);
+    padding: 25px;
+    border-radius: 4px;
+}
+
+.card-title {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--porsche-black);
+    border-left: 3px solid var(--porsche-black);
+    padding-left: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th {
+    text-align: left;
+    padding: 10px;
+    color: var(--text-muted);
+    border-bottom: 2px solid var(--porsche-light-grey);
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid var(--porsche-light-grey);
+}
+
+.badge-premium {
+    background-color: var(--porsche-black);
+    color: var(--porsche-white);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 11px;
+}
+
+.chart-container {
+    position: relative;
+    height: 280px;
+    width: 100%;
+}
